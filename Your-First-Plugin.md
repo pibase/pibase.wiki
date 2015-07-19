@@ -45,3 +45,16 @@ Add the two .jar files you downloaded.
 Click *OK*.
 
 You are now ready to start developing plugins!
+
+## The Main Class
+The Main Class for our plugin is what piBase Core will look at to load our plugin. Let's create it now!
+
+Right click on *src* under your project, and choose **New** > **Class** (If you don't see it, click on the triangle next to your project)
+
+In the *package* field, we need to set up our package.
+
+I will be using `com.justinoboyle.pibase.example.main` as my package. Keep in mind, **your package name must be unique to you and your plugin!**
+
+In the *class name* field, we will be typing the name of our class. I will be using `TutorialCore` as my class name.
+
+Click *Finish*!
